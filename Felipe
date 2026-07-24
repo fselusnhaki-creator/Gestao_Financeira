@@ -1,0 +1,103 @@
+NEXT_PUBLIC_SUPABASE_URL=https://aukyyeazfjhgkqmkwrkb.supabase.co
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=COLE_AQUI_A_CHAVE_PUBLICAVEL
+
+.next/
+node_modules/
+.env.local
+.vercel
+*.log
+.DS_Store
+
+/// <reference types="next" />
+/// <reference types="next/image-types/global" />
+
+{
+  "name": "gestao-financeira-sffs",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.5.2",
+    "@supabase/supabase-js": "^2.49.1",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "typescript": "^5.7.2"
+  }
+}
+
+# SFFS — Gestão Financeira
+
+Aplicação web da Central Financeira da Família Selusnhaki.
+
+## Tecnologias
+
+- Next.js
+- React
+- TypeScript
+- Supabase
+- Vercel
+
+## Configuração
+
+1. Copie `.env.example` para `.env.local`.
+2. No Supabase, abra **Project Settings → API Keys**.
+3. Copie a chave **Publishable**.
+4. Preencha `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.
+5. Execute:
+
+```bash
+npm install
+npm run dev
+```
+
+## Segurança
+
+Nunca coloque no GitHub:
+
+- senha do banco;
+- secret key;
+- service role key;
+- JWT secret.
+
+A aplicação usa apenas a chave publicável e depende das políticas RLS configuradas no banco.
+
+## Estado atual
+
+- Página inicial
+- Login e cadastro por e-mail
+- Dashboard conectado ao Supabase
+- Consulta de lançamentos
+- Cadastro básico de despesa
+
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [{"name": "next"}],
+    "paths": {"@/*": ["./*"]}
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
